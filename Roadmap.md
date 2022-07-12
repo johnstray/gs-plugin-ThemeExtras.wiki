@@ -1,12 +1,8 @@
-## List of tasks still todo for development
+### Features to be added in future versions:
 
-### Error Handling
-- Check for class existence before loading. Handle it if its missing.
-
-### New functionality
-- Add functionality to enable dynamic on-the-fly changing of themes. ?tpl=Theme
-- Add support for custom fields on blog pages/posts
-- Add support for type="range" inputs
-- Add support for making fields required, show error if not entered
-- Add support for select inputs to select multiple
-- Add support for select inputs to have groups
+- [ ] Add functionality to enable dynamic on-the-fly changing of themes. ?tpl=Theme
+- [ ] Add support for custom fields on blog pages/posts
+- [ ] Add support for type="range" inputs
+- [ ] Add support for making fields required, show error if not entered
+- [ ] Add support for select inputs to select multiple
+- [ ] Add support for select inputs to have groups
